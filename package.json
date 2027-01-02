@@ -1,6 +1,6 @@
 {
   "name": "@jamsite/plugin-source-wp",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Read Wordpress site data with rest api",
   "main": "./lib",
   "directories": {
